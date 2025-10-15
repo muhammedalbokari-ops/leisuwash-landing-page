@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leisuwash DG HP Touchless Car Wash - Yemen</title>
+    <meta name="description" content="Fast, safe, and touchless car wash services in Yemen using Leisuwash DG HP equipment. Book now!">
+    
+    <!-- Performance optimizations -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"> <!-- Lazy-load Google Font -->
+    
+    <!-- CSS File -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body dir="ltr" id="bodyDir">
+    <header class="sticky-header">
+        <div class="container">
+            <div class="header-content">
+                <img src="logo.png" alt="Leisuwash DG HP Logo" class="logo"> <!-- Replace with your logo -->
+                <nav>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="language-switcher">
+                    <button id="langToggle">Switch to Arabic</button> <!-- Toggles language -->
+                </div>
+                <a href="#booking" class="cta-button">Book a Wash Now</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content container">
+                <video autoplay loop muted playsinline class="hero-video" loading="lazy">
+                    <source src="car-wash-video.mp4" type="video/mp4"> <!-- Replace with your video; use WebP/AVIF for images -->
+                    Your browser does not support the video tag.
+                </video>
+                <h1 id="heroHeadline">Fast. Safe. Touchless.</h1>
+                <h2 id="heroSubheadline">Experience the best touchless car wash in Yemen with Leisuwash DG HP.</h2>
+                <a href="#booking" class="cta-button">Reserve Your Spot Today</a>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="section">
+            <div class="container">
+                <h2 id="howItWorksTitle">How It Works</h2>
+                <div class="steps">
+                    <div class="step">
+                        <img src="step1-icon.png" alt="Step 1 Icon" loading="lazy"> <!-- Use WebP/AVIF images -->
+                        <p id="step1Text">Select your wash package.</p>
+                    </div>
+                    <div class="step">
+                        <img src="step2-icon.png" alt="Step 2 Icon" loading="lazy">
+                        <p id="step2Text">Choose a time slot.</p>
+                    </div>
+                    <div class="step">
+                        <img src="step3-icon.png" alt="Step 3 Icon" loading="lazy">
+                        <p id="step3Text">Drive in and relax.</p>
+                    </div>
+                    <div class="step">
+                        <img src="step4-icon.png" alt="Step 4 Icon" loading="lazy">
+                        <p id="step4Text">Get a spotless car in minutes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About System Section -->
+        <section id="about-system" class="section">
+            <div class="container">
+                <div class="about-content">
+                    <img src="machine-image.webp" alt="Leisuwash DG HP Machine" loading="lazy" class="about-image">
+                    <div class="about-text">
+                        <h2 id="aboutTitle">About Leisuwash DG HP</h2>
+                        <ul>
+                            <li id="feature1">Advanced touchless technology for a safe wash.</li>
+                            <li id="feature2">High-pressure cleaning without scratches.</li>
+                            <li id="feature3">Eco-friendly and water-efficient.</li>
+                            <li id="feature4">Quick service in under 5 minutes.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="section">
+            <div class="container">
+                <h2 id="pricingTitle">Our Pricing Plans</h2>
+                <div class="pricing-cards">
+                    <div class="pricing-card">
+                        <h3 id="basicTitle">Basic / الأساسي</h3>
+                        <p id="basicDesc">Quick exterior wash.</p>
+                        <p class="price">$20</p>
+                        <a href="#booking" class="cta-button">Book Now</a>
+                    </div>
+                    <div class="pricing-card">
+                        <h3 id="premiumTitle">Premium / المميز</h3>
+                        <p id="premiumDesc">Exterior + wheel clean.</p>
+                        <p class="price">$30</p>
+                        <a href="#booking" class="cta-button">Book Now</a>
+                    </div>
+                    <div class="pricing-card">
+                        <h3 id="ultimateTitle">Ultimate / النهائي</h3>
+                        <p id="ultimateDesc">Full interior and exterior.</p>
+                        <p class="price">$35</p>
+                        <a href="#booking" class="cta-button">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section id="booking" class="section">
+            <div class="container">
+                <h2 id="bookingTitle">Book Your Wash</h2>
+                <form id="bookingForm">
+                    <label for="name" id="nameLabel">Name:</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                    
+                    <label for="phone" id="phoneLabel">Phone:</label>
+                    <input type="tel" id="phone" placeholder="Enter your phone number" required>
+                    
+                    <label for="carType" id="carTypeLabel">Car Type:</label>
+                    <select id="carType" required>
+                        <option value="">Select car type</option>
+                        <option value="sedan">Sedan</option>
+                        <option value="suv">SUV</option>
+                        <option value="truck">Truck</option>
+                    </select>
+                    
+                    <label for="timeSlot" id="timeSlotLabel">Time Slot:</label>
+                    <input type="time" id="timeSlot" required>
+                    
+                    <button type="submit" class="cta-button">Book a Wash Now</button>
+                </form>
+                <div id="formFeedback" class="feedback"></div> <!-- Shows confirmation -->
+            </div>
+        </section>
+
+        <!-- Support & Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 id="contactTitle">Need Help? / هل تحتاج إلى مساعدة؟</h2>
+                <div class="contact-details">
+                    <p><strong>Phone:</strong> <a href="tel:+967123456789">+967 123 456 789</a></p>
+                    <p><strong>WhatsApp:</strong> <a href="https://wa.me/967123456789" target="_blank">Chat with us</a></p>
+                    <p><strong>Email:</strong> info@leisuwash-yemen.com</p>
+                    <p><strong>Working Hours:</strong> 8 AM - 8 PM daily</p>
+                    <iframe src="https://www.google.com/maps/embed?pb=..." width="100%" height="200" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe> <!-- Replace with your map embed code -->
+                    <a href="tel:+967123456789" class="cta-button">Call Us Now / اتصل بنا الآن</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Quick Links: <a href="#hero">Home</a> | <a href="#how-it-works">How It Works</a> | <a href="#pricing">Pricing</a> | <a href="#contact">Contact</a></p>
+            <p>Social: Follow us on Facebook & Instagram</p>
+            <button id="footerLangToggle">Switch Language</button>
+            <p id="copyright">© 2023 Leisuwash Yemen. All rights reserved. / © 2023 ليوسواش اليمن. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js" defer></script>
+</body>
+</html>
